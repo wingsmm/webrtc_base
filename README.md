@@ -4,18 +4,19 @@
  
 [5G时代必备音视频WebRTC实时互动直播技术入门与实战](https://coding.imooc.com/class/chapter/329.html)
 
-## 第1章 学习指南【学习困惑有人答，不用自己瞎摸索】
+## 第1章 学习指南 [PDF](./pdf/第1章%20学习指南.pdf) 
 
 - 1-1 【学前必看】课程导学
 - 1-2 【快来认识我】WebRTC介绍
 
-## 第2章 WebRTC原理与架构
+## 第2章 WebRTC原理与架构 [PDF](./pdf/第2章%20WebRTC原理与架构.pdf)
 
 - 2-1 【必备原理】webrtc架构
 - 2-2 【功能概要】WebRTC目录结构
 - 2-3 【必备原理】WebRTC运行机制
 
-## 第3章 Web服务器原理与Node.js搭建
+## 第3章 Web服务器原理与Node.js搭建 [PDF](./pdf/第3章%20Web服务器原理与Nodejs搭建.pdf)
+
 
 - 3-1 【基础铺垫，学前有概念】Web服务器工作原理
 - 3-2 【来点实战】Node.js环境搭建
@@ -52,13 +53,13 @@
     http_server.listen(80, '0.0.0.0');
 ```
 
-## 第4章 JavaScript必备知识回顾
+## 第4章 JavaScript必备知识回顾  [PDF](./pdf/第4章%20JavaScript必备知识回顾.pdf)
 
 - 4-1 【JS调试工具使用】JavaScript调试
 - 4-2 【怕你不熟JS，补充一下】变量与基本运算
 - 4-3 【怕你不熟JS，补充一下】判断循环与函数
 
-## 第5章 WebRTC设备管理
+## 第5章 WebRTC设备管理  [PDF](./pdf/第5章%20WebRTC设备管理.pdf)
 
 - 5-1 【基础铺垫，学前有概念】WebRTC获取音视频设备
 - 5-2 【来点实战】在页面中显示获取到的设备
@@ -108,7 +109,7 @@ function handleError(err) {
 
 ```
 
-## 第6章 WebRTC音视频数据采集
+## 第6章 WebRTC音视频数据采集 [PDF](./pdf/第6章%20WebRTC音视频数据采集.pdf)
 
 - 6-1 【基础铺垫，学前有概念】WebRTC音视频数据采集
 - 6-2 【浏览器适配方法】WebRTC_API_适配
@@ -120,14 +121,14 @@ function handleError(err) {
 - 6-8 【来点实战】WebRTC只采集音频数据
 - 6-9 【来点实战】MediaStreamAPI及获取视频约束
 
-## 第7章 WebRTC音视频录制实战
+## 第7章 WebRTC音视频录制实战   [PDF](./pdf/第7章%20WebRTC音视频录制实战.pdf)
 
 - 7-1 【基础铺垫，学前有概念】WebRTC录制基本知识
 - 7-2 【来点实战】录制音视频实战-1
 - 7-3 【来点实战】录制音视频实战-2
 - 7-4 【来点实战】WebRTC采集屏面数据
 
-## 第8章 WebRTC信令服务器实现
+## 第8章 WebRTC信令服务器实现   [PDF](./pdf/第8章%20WebRTC信令服务器实现.pdf) 
 
 - 8-1 【基础铺垫，学前有概念】如何使用socket.io发送消息
 - 8-2 【基础铺垫，学前有概念】WebRTC信令服务器原理
@@ -153,7 +154,7 @@ function handleError(err) {
     ```
 
 
-## 第9章 WebRTC网络基础补充：P2P/STUN/TURN/ICE知识
+## 第9章 WebRTC网络基础补充：P2P/STUN/TURN/ICE知识  [PDF](./pdf/第9章%20WebRTC网络基础补充：P2PSTUNTURNICE知识.pdf)
 
 - 9-1 【基础铺垫，学前有概念】WebRTC网络传输基本知识
 - 9-2 【基础铺垫，学前有概念】NAT打洞原理
@@ -167,7 +168,7 @@ function handleError(err) {
 - 9-10 【来点实战-抓包工具使用】网络分析方法 tcpdump 与 wireshark实战-2
 - 9-11 搭建TURN服务
 
-## 第10章 端对端1V1传输基本流程
+## 第10章 端对端1V1传输基本流程 [PDF](./pdf/第10章%20端对端1V1传输基本流程.pdf)
 
 - 10-1 【必备原理】媒体能力协商过程一
 - 10-2 【必备原理】媒体能力协商过程二
@@ -177,14 +178,14 @@ function handleError(err) {
 - 10-6 【来点实战】获取 offer/answer 创建的 SDP
 - 10-7 WebRTC媒体协商的过程是怎样的？
 
-## 第11章 WebRTC核心之SDP详解
+## 第11章 WebRTC核心之SDP详解   [PDF](./pdf/第11章%20WebRTC核心之SDP详解.pdf)
 
 - 11-1 【协议规范】SDP规范
 - 11-2 【协议规范】WebRTC中的SDP
 - 11-3 【详解】WebRTC中Offer_AnswerSDP
 - 11-4 对于SDP协议是做什么用的？
 
-## 第12章 实现1V1音视频实时互动直播系统
+## 第12章 实现1V1音视频实时互动直播系统 [PDF](./pdf/第12章%20实现1V1音视频实时互动直播系统.pdf)
 
 - 12-1 【来点实战】STUN_TURN服务器搭建
 - 12-2 【参数介绍】再论RTCPeerConnection
@@ -198,7 +199,7 @@ function handleError(err) {
 - 12-10 【来点实战-增加媒体协商的逻辑】WebRTC客户端的实现-3
 - 12-11 【作业】实现共享远程桌面
 
-## 第13章 WebRTC核心之RTP 媒体控制与数据统计
+## 第13章 WebRTC核心之RTP 媒体控制与数据统计    [PDF](./pdf/第13章%20WebRTC核心之RTP%20媒体控制与数据统计.pdf)
 
 - 13-1 【基础铺垫，学前有概念】RTPRReceiver发送器
 - 13-2 【基础铺垫，学前有概念】RTPSender发送器
@@ -207,13 +208,13 @@ function handleError(err) {
 - 13-5 【来点实战】WebRTC统计信息-1
 - 13-6 【来点实战】WebRTC统计信息-2
 
-## 第14章 WebRTC非音视频数据传输
+## 第14章 WebRTC非音视频数据传输    [PDF](./pdf/第14章%20WebRTC非音视频数据传输.pdf)
 
 - 14-1 【基础铺垫，学前有概念】传输非音视频数据基础知识
 - 14-2 【来点实战】端到端文本聊天
 - 14-3 【练手的机会来了】文件实时传输
 
-## 第15章 WebRTC实时数据传输网络协议详解
+## 第15章 WebRTC实时数据传输网络协议详解    [PDF](./pdf/第15章%20WebRTC实时数据传输网络协议详解.pdf)
 
 - 15-1 【协议规范】RTP-SRTP协议头讲解
 - 15-2 【协议规范】RTCP中的SR与RR报文
@@ -221,7 +222,7 @@ function handleError(err) {
 - 15-4 【来点实战】wireshark分析rtp-rtcp包
 - 15-5 DTLS与SRTP 的关系是什么？
 
-## 第16章 Android端与浏览器互通
+## 第16章 Android端与浏览器互通 [PDF](./pdf/第16章%20Android端与浏览器互通.pdf)
 
 - 16-1 Android与浏览器互通基本知识
 - 16-2 WebRTCNative开发逻辑
@@ -229,7 +230,7 @@ function handleError(err) {
 - 16-4 实战-通过socket.io实现信令收发
 - 16-5 实战-Andorid与浏览器互通
 
-## 第17章 iOS端与浏览器互通
+## 第17章 iOS端与浏览器互通 [PDF](./pdf/第17章%20iOS端与浏览器互通.pdf)
 
 - 17-1 iOS权限获取
 - 17-2 iOS引入WebRTC库
@@ -241,6 +242,6 @@ function handleError(err) {
 - 17-8 iOS远端视频渲染
 - 17-9 HTTPS 服务
 
-## 第18章 课程总结
+## 第18章 课程总结  [PDF](./pdf/第18章%20课程总结.pdf)
 
 - 18-1 课程总结

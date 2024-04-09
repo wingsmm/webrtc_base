@@ -23,6 +23,35 @@
 - 3-4 【来点实战】创建https服务
 - 3-5 【来点实战】实现一个真正的 Web服务器
 
+```js
+
+    'use strict'
+
+    var http = require('http');
+    var https = require('https');
+    var fs = require('fs');
+
+    var serveIndex = require('serve-index');
+
+    var express = require('express');
+    var app = express();
+
+    //顺序不能换
+    app.use(serveIndex('./public'));
+    app.use(express.static('./public'));
+
+    var options = {
+        key  : fs.readFileSync('./cert/1557605_www.learningrtc.cn.key'),
+        cert : fs.readFileSync('./cert/1557605_www.learningrtc.cn.pem') 
+    }
+
+    var https_server = https.createServer(options, app);
+    https_server.listen(443, '0.0.0.0');
+
+    var http_server = http.createServer(app);
+    http_server.listen(80, '0.0.0.0');
+```
+
 ## 第4章 JavaScript必备知识回顾
 
 - 4-1 【JS调试工具使用】JavaScript调试

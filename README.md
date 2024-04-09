@@ -135,6 +135,24 @@ function handleError(err) {
 - 8-4 【来点实战】利用socket.io实现简单聊天室-1
 - 8-5 【来点实战】利用socket.io实现简单聊天室-2
 
+    - 服务端与客户端的socket.io版本
+
+    ```json
+    {
+        "dependencies": {
+            "express": "^4.19.2",
+            "log4js": "^6.9.1",
+            "serve-index": "^1.9.1",
+            "socket.io": "^2.0.3"
+        }
+    }
+    ```
+
+    ```html
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/2.0.3/socket.io.js"></script>
+    ```
+
+
 ## 第9章 WebRTC网络基础补充：P2P/STUN/TURN/ICE知识
 
 - 9-1 【基础铺垫，学前有概念】WebRTC网络传输基本知识

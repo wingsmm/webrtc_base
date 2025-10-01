@@ -65,10 +65,6 @@ io.on('error', function (error) {
 	logger.error('Socket.IO error:', error);
 });
 
-var sockio = socketIo(http_server);
-sockio.on('error', function (error) {
-	logger.error('Socket.IO (HTTP) error:', error);
-});
 
 // 封装公共的 Socket.IO 连接处理逻辑  
 function setupSocketIo(io) {
@@ -143,7 +139,6 @@ function setupSocketIo(io) {
 
 // 应用封装函数来减少重复代码  
 setupSocketIo(io);
-setupSocketIo(sockio);
 
 https_server.listen(8081, '0.0.0.0', () => {
 	console.log('HTTPS server is running on port 8081');

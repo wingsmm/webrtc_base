@@ -114,3 +114,12 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# SSL certificates and private keys
+*.key
+*.crt
+*.pem
+*.csr
+
+# Application logs
+app.log
